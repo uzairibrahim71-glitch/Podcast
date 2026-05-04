@@ -286,6 +286,64 @@ h1, h2, h3, h4, h5, h6 {
   box-shadow: 0 25px 50px rgba(0, 0, 0, 0.4);
 }
 
+.simple-video-container {
+  width: 100%;
+  max-width: 350px;
+  margin: 0 auto 15px;
+  border-radius: 10px;
+  overflow: hidden;
+  background: var(--dark);
+  position: relative;
+  
+  /* Neon 3D Border Effect */
+  border: 2px solid transparent;
+  background: 
+    linear-gradient(var(--dark), var(--dark)) padding-box,
+    linear-gradient(45deg, #ff00ff, #00ffff, #ff00ff, #00ffff) border-box;
+  border-radius: 10px;
+  
+  /* 3D Shadow Effect */
+  box-shadow: 
+    0 0 20px rgba(255, 0, 255, 0.5),
+    0 0 40px rgba(0, 255, 255, 0.3),
+    0 0 60px rgba(255, 0, 255, 0.2),
+    0 8px 32px rgba(0, 0, 0, 0.3),
+    inset 0 0 20px rgba(255, 122, 0, 0.1);
+  
+  /* Neon Glow Animation */
+  animation: neonGlow 3s ease-in-out infinite alternate;
+}
+
+@keyframes neonGlow {
+  0% {
+    box-shadow: 
+      0 0 20px rgba(255, 0, 255, 0.5),
+      0 0 40px rgba(0, 255, 255, 0.3),
+      0 0 60px rgba(255, 0, 255, 0.2),
+      0 8px 32px rgba(0, 0, 0, 0.3),
+      inset 0 0 20px rgba(255, 122, 0, 0.1);
+    filter: hue-rotate(0deg);
+  }
+  50% {
+    box-shadow: 
+      0 0 30px rgba(0, 255, 255, 0.7),
+      0 0 50px rgba(255, 0, 255, 0.5),
+      0 0 70px rgba(0, 255, 255, 0.3),
+      0 8px 32px rgba(0, 0, 0, 0.3),
+      inset 0 0 25px rgba(255, 122, 0, 0.15);
+    filter: hue-rotate(180deg);
+  }
+  100% {
+    box-shadow: 
+      0 0 20px rgba(255, 0, 255, 0.5),
+      0 0 40px rgba(0, 255, 255, 0.3),
+      0 0 60px rgba(255, 0, 255, 0.2),
+      0 8px 32px rgba(0, 0, 0, 0.3),
+      inset 0 0 20px rgba(255, 122, 0, 0.1);
+    filter: hue-rotate(360deg);
+  }
+}
+
 .banner-3d-front {
   background: linear-gradient(135deg, var(--primary-orange), var(--secondary-orange));
 }
@@ -1880,6 +1938,7 @@ select:focus ~ .cursor-mic-3d {
   }
 }
 
+
 /* ===== Cursor Particle Effects ===== */
 .cursor-particle {
   position: fixed;
@@ -2141,5 +2200,30 @@ select:focus ~ .cursor-mic-3d {
       opacity: 0;
       border-width: 1px;
     }
+  }
+}
+
+/* ===== Responsive Neon 3D Video Effects ===== */
+@media (max-width: 768px) {
+  .simple-video-container {
+    /* Adjusted neon effect for tablet */
+    box-shadow: 
+      0 0 15px rgba(255, 0, 255, 0.4),
+      0 0 30px rgba(0, 255, 255, 0.25),
+      0 0 45px rgba(255, 0, 255, 0.15),
+      0 6px 24px rgba(0, 0, 0, 0.25),
+      inset 0 0 15px rgba(255, 122, 0, 0.08);
+  }
+}
+
+@media (max-width: 576px) {
+  .simple-video-container {
+    /* Adjusted neon effect for mobile */
+    box-shadow: 
+      0 0 10px rgba(255, 0, 255, 0.3),
+      0 0 20px rgba(0, 255, 255, 0.2),
+      0 0 30px rgba(255, 0, 255, 0.1),
+      0 4px 16px rgba(0, 0, 0, 0.2),
+      inset 0 0 10px rgba(255, 122, 0, 0.06);
   }
 }

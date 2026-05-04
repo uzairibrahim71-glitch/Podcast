@@ -184,7 +184,6 @@ include "NiceAdmin/conn.php";
             <div class="scroll-mouse">
                 <div class="scroll-wheel"></div>
             </div>
-            <!-- <p class="scroll-text">Scroll to explore</p> -->
         </div>
     </section>
 
@@ -192,7 +191,7 @@ include "NiceAdmin/conn.php";
     <section id="about" class="py-5 bg-light">
         <div class="container">
             <div class="row align-items-center">
-                <div class="col-lg-6 mb-4 mb-lg-0">
+                <div class="col-lg-9 mb-4 mb-lg-0">
                     <div class="about-content animate-on-scroll">
                         <h2 class="display-5 fw-bold text-dark mb-4">
                             Your <span class="text-orange">Tales by Tmingle</span> Studio
@@ -204,37 +203,38 @@ include "NiceAdmin/conn.php";
                         <div class="row g-4">
                             <div class="col-md-6">
                                 <div class="feature-card d-flex align-items-start">
-                                    <i class="fas fa-microphone-alt text-orange fs-4 me-3"></i>
+                                    <!-- <i class="fas fa-microphone-alt text-orange fs-4 me-3"></i> -->
+                                     <img src="images/timfinal.png" style="width:20%; height:100px">
                                     <div>
-                                        <h5 class="fw-bold">Professional Recording</h5>
-                                        <p class="text-muted small">High-quality audio and video equipment for crystal clear sound</p>
+                                        <h5 class="fw-bold">For Pets Lovers</h5>
+                                        <p class="text-muted small">Connecting Global Animal Lovers with Tales by T-mingle</p>
                                     </div>
                                 </div>
                             </div>
                             <div class="col-md-6">
                                 <div class="feature-card d-flex align-items-start">
-                                    <i class="fas fa-video text-orange fs-4 me-3"></i>
+                                     <img src="images/owl1.png" style="width:20%; height:100px">
                                     <div>
-                                        <h5 class="fw-bold">Video Production</h5>
-                                        <p class="text-muted small">4K video recording and professional editing services</p>
+                                        <h5 class="fw-bold">For Veterinary</h5>
+                                        <p class="text-muted small">Connect with Veterinary Experts Through Podcasts</p>
                                     </div>
                                 </div>
                             </div>
                             <div class="col-md-6">
                                 <div class="feature-card d-flex align-items-start">
-                                    <i class="fas fa-broadcast-tower text-orange fs-4 me-3"></i>
+                                     <img src="images/parrot1.png" style="width:20%; height:100px">
                                     <div>
-                                        <h5 class="fw-bold">Live Streaming</h5>
-                                        <p class="text-muted small">Professional live broadcast and streaming capabilities</p>
+                                        <h5 class="fw-bold">For Marketing Strategies</h5>
+                                        <p class="text-muted small">Turn Podcasts into Powerful Marketing Tools Today</p>
                                     </div>
                                 </div>
                             </div>
                             <div class="col-md-6">
                                 <div class="feature-card d-flex align-items-start">
-                                    <i class="fas fa-users text-orange fs-4 me-3"></i>
+                                     <img src="images/bear1.png" style="width:20%; height:100px">
                                     <div>
-                                        <h5 class="fw-bold">Expert Support</h5>
-                                        <p class="text-muted small">Professional guidance from recording to publishing</p>
+                                        <h5 class="fw-bold">For Business/Promotions</h5>
+                                        <p class="text-muted small">Grow and Promote your Business with Tales by Tmingle</p>
                                     </div>
                                 </div>
                             </div>
@@ -242,11 +242,12 @@ include "NiceAdmin/conn.php";
                     </div>
                 </div>
                 
-                <div class="col-lg-6">
+                <div class="col-lg-3" style="padding-top:30px">
                     <div class="about-images animate-on-scroll">
                         <div class="image-grid">
-                            <img src="https://picsum.photos/seed/studio-equipment/400/300.jpg" alt="podcast recording equipment" class="img-fluid rounded-3 shadow mb-3">
-                            <img src="https://picsum.photos/seed/recording-session/400/300.jpg" alt="professional podcast recording session" class="img-fluid rounded-3 shadow">
+                             <video width="100%" height="auto" autoplay loop controls>
+                                <source src="images/Poadcast.mp4" type="video/mp4">
+                            </video>
                         </div>
                     </div>
                 </div>
@@ -272,8 +273,6 @@ include "NiceAdmin/conn.php";
                         <span class="step active" data-step="1">1</span>
                         <span class="step" data-step="2">2</span>
                         <span class="step" data-step="3">3</span>
-                        <!-- <span class="step" data-step="4">4</span>
-                        <span class="step" data-step="5">5</span> -->
                     </div>
                 </div>
 <?php
@@ -386,7 +385,7 @@ if(isset($_POST['btnSubmit']))
                                 <label class="form-check-label" for="parrot">
                                     Enter your Full Name
                                 </label>
-                            <input type="text" class="form-control" id="info" placeholder="Anna Khan" name="name">
+                            <input type="text" class="form-control" id="info" placeholder="Enter your Full Name" name="name">
  
                         </div>
                               <div class="form-check-group">
@@ -610,7 +609,7 @@ if(isset($_POST['btnSubmit']))
                                 <label class="form-check-label" for="parrot">
                                     Enter your Social/Website Link
                                 </label>
-                            <input type="text" class="form-control" id="info"  placeholder="https://elevoratech.us/" name="socials">
+                            <input type="text" class="form-control" id="info"  placeholder="Enter Link" name="socials">
  
                                
                             </div>
@@ -748,15 +747,6 @@ if(isset($_POST['btnSubmit']))
                         
                         
                         
-                        <div class="info-card bg-white p-4 rounded-3 shadow-sm mb-3">
-                            <div class="d-flex align-items-center">
-                                <i class="fas fa-map-marker-alt text-orange fs-4 me-3"></i>
-                                <div>
-                                    <h5 class="fw-bold mb-1">Location</h5>
-                                    <p class="text-muted mb-0">Toronto, ON, Canada</p>
-                                </div>
-                            </div>
-                        </div>
                         
                         <!-- Social Media -->
                         <div class="social-links bg-white p-4 rounded-3 shadow-sm">
@@ -771,12 +761,6 @@ if(isset($_POST['btnSubmit']))
                                 <a href="https://www.instagram.com/tminglepets/" class="social-link">
                                     <i class="fab fa-instagram"></i>
                                 </a>
-                                <!-- <a href="#" class="social-link">
-                                    <i class="fab fa-youtube"></i>
-                                </a> -->
-                                <!-- <a href="#" class="social-link">
-                                    <i class="fab fa-spotify"></i>
-                                </a> -->
                             </div>
                         </div>
                     </div>
